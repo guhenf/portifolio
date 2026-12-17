@@ -22,7 +22,6 @@ export const projects: Project[] = [
   { name: 'Portfólio em React', description: 'Este site: React, TypeScript e Vite, com um mini game em canvas.', tags: ['React', 'TypeScript', 'Vite'], repo: 'guhenf' },
   { name: 'ClinAgenda', description: 'Front-end de um sistema de agendamento para clínicas.', tags: ['Vue'], repo: 'clinAgenda-Frontend' },
   { name: 'Tic Tac Toe', description: 'Jogo da velha para web, pensado primeiro para celular.', tags: ['HTML', 'CSS', 'JavaScript'], repo: 'ticaoegame' },
-  { name: 'Teste técnico Pecege', description: 'Teste técnico para vaga de desenvolvedor front-end, publicado na Vercel.', tags: ['Next.js', 'JavaScript'], repo: 'pecege-test-next', live: 'https://pecege-test-next.vercel.app' },
   { name: 'Introdução a DDD', description: 'Estudos de Domain-Driven Design em C#.', tags: ['C#', '.NET', 'DDD'], repo: 'introducao_em_DDD' },
   { name: 'Toggle theme', description: 'Base com alternância de tema claro e escuro para usar em aplicações futuras.', tags: ['TypeScript'], repo: 'toggletheme' },
   { name: 'Pets API', description: 'API desenvolvida no curso VemSerDev.', tags: ['TypeScript', 'API'], repo: 'pets' },

@@ -5,7 +5,7 @@ export default function Projects() {
     <section className="band" id="projetos">
       <div className="wrap">
         <h2>Projetos</h2>
-        <p className="lead">Uma seleção do que já fiz: projetos pessoais e em equipe, testes técnicos e estudos.</p>
+        <p className="lead">Uma seleção do que já fiz: projetos pessoais, em equipe e estudos.</p>
         <ul className="proj">
           {projects.map(p => (
             <li key={p.name}>
