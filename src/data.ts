@@ -13,11 +13,12 @@ export type Project = {
   name: string
   description: string
   tags: string[]
-  repo: string
+  repo?: string // sem repo: código privado, o link "Código" não aparece
   live?: string
 }
 
 export const projects: Project[] = [
+  { name: 'Bola FC', description: 'Jogo de futebol arcade em 3D que roda no navegador, inspirado nos jogos sociais de 2010. Projeto em equipe: trabalhei no menu inicial, na criação de clube e na partida livre.', tags: ['Three.js', 'JavaScript', 'TypeScript', 'AWS'], live: 'https://bolafc.com' },
   { name: 'Portfólio em React', description: 'Este site: React, TypeScript e Vite, com um mini game em canvas.', tags: ['React', 'TypeScript', 'Vite'], repo: 'guhenf' },
   { name: 'ClinAgenda', description: 'Front-end de um sistema de agendamento para clínicas.', tags: ['Vue'], repo: 'clinAgenda-Frontend' },
   { name: 'Tic Tac Toe', description: 'Jogo da velha para web, pensado primeiro para celular.', tags: ['HTML', 'CSS', 'JavaScript'], repo: 'ticaoegame' },

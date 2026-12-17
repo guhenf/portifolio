@@ -5,10 +5,10 @@ export default function Projects() {
     <section className="band" id="projetos">
       <div className="wrap">
         <h2>Projetos</h2>
-        <p className="lead">Uma seleção do que está no meu GitHub: projetos pessoais, testes técnicos e estudos.</p>
+        <p className="lead">Uma seleção do que já fiz: projetos pessoais e em equipe, testes técnicos e estudos.</p>
         <ul className="proj">
           {projects.map(p => (
-            <li key={p.repo}>
+            <li key={p.name}>
               <h3>{p.name}</h3>
               <div>
                 <p>{p.description}</p>
@@ -17,7 +17,7 @@ export default function Projects() {
                 </div>
               </div>
               <div className="links">
-                <a href={`${GITHUB}/${p.repo}`}>Código</a>
+                {p.repo && <a href={`${GITHUB}/${p.repo}`}>Código</a>}
                 {p.live && <a href={p.live}>Ver online</a>}
               </div>
             </li>
